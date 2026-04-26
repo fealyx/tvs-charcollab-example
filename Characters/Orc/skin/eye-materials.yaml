@@ -1,0 +1,109 @@
+eyeMaterial:
+    -     brightness: 1
+          category: 5
+          contrast: 0
+          corneaNormalMapTex: eyeball_NORM_Pupil
+          emissionColor:
+            a: 0
+            b: 0
+            g: 0
+            r: 0
+          emissionRotationSpeed: 0
+          emissiveMapTex: ""
+          glowColor:
+            a: 0.23137255012989044
+            b: 0
+            g: 0.13527339696884155
+            r: 0.8867924213409424
+          hsvaHue: 0
+          hsvaSaturation: 0
+          irisColor:
+            a: 1
+            b: 0.3473684787750244
+            g: 0.6155057549476624
+            r: 1
+          irisMaskTex: eyeball_MASK_Normal
+          irisNormalMapTex: eyeball_NORM_Iris
+          irisSize: 2.3299999237060547
+          irisTex: eyeball_IRIS_CAT_01
+          limbalColor:
+            a: 1
+            b: 0
+            g: 0
+            r: 0
+          limbalRingAmount: 0.800000011920929
+          normalMapTex: SeamlessOrganic
+          normalScale: 2
+          normalStrength: 0.10000000149011612
+          parallaxEffect: 0.09000000357627869
+          presetName: EyesCat
+          pupilDilation: 0.45948633551597595
+          reflectionTerm: 0.02500000037252903
+          scaleAll: 1.819182276725769
+          scleraColor:
+            a: 1
+            b: 0.9632353186607361
+            g: 0.9632353186607361
+            r: 0.9632353186607361
+          scleraShadeTex: shadows_sclera_01
+          scleraSize: 0.9679999947547913
+          scleraTex: eyeball_DIFF_Sclera
+          shadeIrisTex: shadows_Iris_01
+          shadowIris: 0.5
+          shadowSclera: 0.4000000059604645
+          smoothness: 1
+          specular: 0.8999999761581421
+    -     brightness: 1
+          category: 6
+          contrast: 0
+          corneaNormalMapTex: eyeball_NORM_Pupil
+          emissionColor:
+            a: 0
+            b: 0
+            g: 0
+            r: 0
+          emissionRotationSpeed: 0
+          emissiveMapTex: ""
+          glowColor:
+            a: 0.23137255012989044
+            b: 0
+            g: 0.13527339696884155
+            r: 0.8867924213409424
+          hsvaHue: 0
+          hsvaSaturation: 0
+          irisColor:
+            a: 1
+            b: 0.3473684787750244
+            g: 0.6155057549476624
+            r: 1
+          irisMaskTex: eyeball_MASK_Normal
+          irisNormalMapTex: eyeball_NORM_Iris
+          irisSize: 2.3299999237060547
+          irisTex: eyeball_IRIS_CAT_01
+          limbalColor:
+            a: 1
+            b: 0
+            g: 0
+            r: 0
+          limbalRingAmount: 0.800000011920929
+          normalMapTex: SeamlessOrganic
+          normalScale: 2
+          normalStrength: 0.10000000149011612
+          parallaxEffect: 0.09000000357627869
+          presetName: EyesCat
+          pupilDilation: 0.45948633551597595
+          reflectionTerm: 0.02500000037252903
+          scaleAll: 1.819182276725769
+          scleraColor:
+            a: 1
+            b: 0.9632353186607361
+            g: 0.9632353186607361
+            r: 0.9632353186607361
+          scleraShadeTex: shadows_sclera_01
+          scleraSize: 0.9679999947547913
+          scleraTex: eyeball_DIFF_Sclera
+          shadeIrisTex: shadows_Iris_01
+          shadowIris: 0.5
+          shadowSclera: 0.4000000059604645
+          smoothness: 1
+          specular: 0.8999999761581421

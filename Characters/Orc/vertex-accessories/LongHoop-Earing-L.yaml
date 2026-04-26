@@ -1,0 +1,45 @@
+_attachType: 1
+_dissolveGroup: 0
+_dissolvePriorityName: ""
+_dissolveTarget: 0
+_modifiers:
+    -     _maxValue: 1
+          _minValue: 0
+          _modifierType: 8
+          _modifierValue: 0
+    -     _maxValue: 2
+          _minValue: 0.10000000149011612
+          _modifierType: 7
+          _modifierValue: 1
+    -     _maxValue: 0.004999999888241291
+          _minValue: -0.004999999888241291
+          _modifierType: 1
+          _modifierValue: -0.004999999888241291
+    -     _maxValue: 0.004999999888241291
+          _minValue: -0.004999999888241291
+          _modifierType: 2
+          _modifierValue: 0.004445760976523161
+    -     _maxValue: 0.004999999888241291
+          _minValue: -0.004999999888241291
+          _modifierType: 3
+          _modifierValue: -0.0019053234718739986
+    -     _maxValue: 90
+          _minValue: -90
+          _modifierType: 4
+          _modifierValue: 0.49707770347595215
+    -     _maxValue: 90
+          _minValue: -90
+          _modifierType: 5
+          _modifierValue: 35.289974212646484
+    -     _maxValue: 90
+          _minValue: -90
+          _modifierType: 6
+          _modifierValue: 0
+_parentName: LEarlobeVertexFollow
+_prefabName: LongHoop-Earing-L
+colors:
+    -     a: 1
+          b: 1
+          g: 1
+          r: 1
+customMaterials: []

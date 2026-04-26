@@ -1,0 +1,151 @@
+colors:
+    -     colorButtonData:
+              -         colorSelectorIndex: 0
+                        currentColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+                        currentColourName: DEFAULT
+                        customMaterialPath: ""
+                        materialIndexes: []
+                        uiColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+          name: exportColorButtonLongHoop-Earing-L
+    -     colorButtonData: []
+          name: exportColorButtonMen Bottom Item
+    -     colorButtonData:
+              -         colorSelectorIndex: 7
+                        currentColor:
+                          a: 1
+                          b: 0.6324474215507507
+                          g: 0.4006650745868683
+                          r: 0.9990851283073425
+                        currentColourName: CUSTOM
+                        customMaterialPath: ""
+                        materialIndexes: []
+                        uiColor:
+                          a: 1
+                          b: 0.6324474215507507
+                          g: 0.4006650745868683
+                          r: 0.9990851283073425
+          name: exportColorButtonChaceHair
+    -     colorButtonData:
+              -         colorSelectorIndex: 18
+                        currentColor:
+                          a: 1
+                          b: 0.17066489160060883
+                          g: 0.6421052813529968
+                          r: 0.41311994194984436
+                        currentColourName: CUSTOM
+                        customMaterialPath: ""
+                        materialIndexes: []
+                        uiColor:
+                          a: 1
+                          b: 0.17066489160060883
+                          g: 0.6421052813529968
+                          r: 0.41311994194984436
+          name: exportColorButtonSKIN_MAIN
+    -     colorButtonData:
+              -         colorSelectorIndex: 0
+                        currentColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+                        currentColourName: DEFAULT
+                        customMaterialPath: ""
+                        materialIndexes: []
+                        uiColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+          name: exportColorButtonEYELASH_MAIN
+    -     colorButtonData:
+              -         colorSelectorIndex: 3
+                        currentColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+                        currentColourName: Metal Lips
+                        customMaterialPath: MetalSkin-Lips
+                        materialIndexes: []
+                        uiColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+          name: exportColorButtonLIPS_MAIN
+    -     colorButtonData:
+              -         colorSelectorIndex: 0
+                        currentColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+                        currentColourName: DEFAULT
+                        customMaterialPath: ""
+                        materialIndexes: []
+                        uiColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+          name: exportColorButtonNAILSFINGERS_MAIN
+    -     colorButtonData: []
+          name: exportColorButtonMen Bottom Item
+    -     colorButtonData:
+              -         colorSelectorIndex: 0
+                        currentColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+                        currentColourName: DEFAULT
+                        customMaterialPath: ""
+                        materialIndexes: []
+                        uiColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+          name: exportColorButtonNAILSFEET_MAIN
+    -     colorButtonData: []
+          name: exportColorButtonMen Bottom Item
+    -     colorButtonData:
+              -         colorSelectorIndex: 0
+                        currentColor:
+                          a: 1
+                          b: 0
+                          g: 0
+                          r: 0
+                        currentColourName: DEFAULT
+                        customMaterialPath: ""
+                        materialIndexes:             - 0
+                        uiColor:
+                          a: 1
+                          b: 0
+                          g: 0
+                          r: 0
+          name: exportColorButtonBrows-BI-12
+    -     colorButtonData:
+              -         colorSelectorIndex: 0
+                        currentColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+                        currentColourName: DEFAULT
+                        customMaterialPath: ""
+                        materialIndexes: []
+                        uiColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+          name: exportColorButtonLongHoop-Earing-L

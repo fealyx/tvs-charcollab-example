@@ -1,0 +1,36 @@
+blendshapes:
+    -     name: ChaceHair_14575__PBMNeckSize
+          value: 77.58937072753906
+    -     name: ChaceHair_14575__GC_BodyMorph
+          value: 63.175254821777344
+    -     name: ChaceHair_14575__FBMVoluptuous
+          value: 43.81908416748047
+    -     name: ChaceHair_14575__FBMThin
+          value: -0.27800649404525757
+    -     name: ChaceHair_14575__FBMHeight
+          value: 1.8532514572143555
+    -     name: ChaceHair_14575__FBMHeavy
+          value: -1.3178677558898926
+    -     name: ChaceHair_14575__G3 Celebrity Series 24
+          value: 40.23613739013672
+    -     name: ChaceHair_14575__Miko Body
+          value: 13.055118560791016
+    -     name: ChaceHair_14575__PHMFantasyNose02_div1
+          value: -44.9254035949707
+    -     name: ChaceHair_14575__Cheetah Head
+          value: 15.999984741210938
+    -     name: ChaceHair_14575__FHM-Dia_head
+          value: 15.904922485351562
+colors:
+    -     a: 1
+          b: 0.6324473023414612
+          g: 0.4006649851799011
+          r: 0.9990851283073425
+    -     a: 1
+          b: 0.6324473023414612
+          g: 0.4006649851799011
+          r: 0.9990851283073425
+customMaterials: []
+hideInCaseOfOverwear: false
+itemName: ChaceHair
+shouldHideHair: false

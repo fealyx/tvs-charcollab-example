@@ -1,0 +1,19 @@
+boneOffset:
+    -     boneName: lThighBend
+          childBoneCompensationMulti: 1
+          localX: -0.01524257194250822
+          localY: 0
+          localZ: 0
+          ragdollBoneName: ""
+    -     boneName: rThighBend
+          childBoneCompensationMulti: 1
+          localX: 0.01524257194250822
+          localY: 0
+          localZ: 0
+          ragdollBoneName: ""
+    -     boneName: head
+          childBoneCompensationMulti: 0
+          localX: 0
+          localY: 0.004958471283316612
+          localZ: 0
+          ragdollBoneName: head

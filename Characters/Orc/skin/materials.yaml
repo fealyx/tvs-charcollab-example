@@ -1,0 +1,151 @@
+skinMaterials:
+    -     category: 0
+          color:
+            a: 1
+            b: 0.17066489160060883
+            g: 0.6421052813529968
+            r: 0.41311994194984436
+          diffuse: Rera-Torso
+          emissive: ""
+          normal: Rera-Torso-B
+          specColor:
+            a: 0.2199999988079071
+            b: 0.2199999988079071
+            g: 0.2199999988079071
+            r: 0.2199999988079071
+          specular: Tifany-CocoTorsoMapS_1002
+    -     category: 1
+          color:
+            a: 1
+            b: 0.17066489160060883
+            g: 0.6421052813529968
+            r: 0.41311994194984436
+          diffuse: Rera-Arms
+          emissive: ""
+          normal: Rera-Arms-B
+          specColor:
+            a: 0.2199999988079071
+            b: 0.2199999988079071
+            g: 0.2199999988079071
+            r: 0.2199999988079071
+          specular: Tifany-CocoArmsMapS_1004
+    -     category: 2
+          color:
+            a: 1
+            b: 0.17066489160060883
+            g: 0.6421052813529968
+            r: 0.41311994194984436
+          diffuse: Rera-Legs
+          emissive: ""
+          normal: Rera-Legs-B
+          specColor:
+            a: 0.2199999988079071
+            b: 0.2199999988079071
+            g: 0.2199999988079071
+            r: 0.2199999988079071
+          specular: Tifany-CocoLegsMapS_1003
+    -     category: 3
+          color:
+            a: 1
+            b: 0.17066489160060883
+            g: 0.6421052813529968
+            r: 0.41311994194984436
+          diffuse: ReraFace
+          emissive: ""
+          normal: Rera-Face-B
+          specColor:
+            a: 0.2199999988079071
+            b: 0.2199999988079071
+            g: 0.2199999988079071
+            r: 0.2199999988079071
+          specular: Tifany-CocoFaceMapS_1001
+    -     category: 4
+          color:
+            a: 1
+            b: 0
+            g: 0
+            r: 0
+          diffuse: Eyelashes
+          emissive: ""
+          normal: ""
+          specColor:
+            a: 0.2199999988079071
+            b: 0.2199999988079071
+            g: 0.2199999988079071
+            r: 0.2199999988079071
+          specular: ""
+    -     category: 7
+          color:
+            a: 0
+            b: 1
+            g: 1
+            r: 1
+          diffuse: ""
+          emissive: ""
+          normal: LeatherBUMP
+          specColor:
+            a: 0.2199999988079071
+            b: 0.2199999988079071
+            g: 0.2199999988079071
+            r: 0.2199999988079071
+          specular: ""
+    -     category: 8
+          color:
+            a: 1
+            b: 1
+            g: 1
+            r: 1
+          diffuse: ReraFace
+          emissive: ""
+          normal: Rera-Face-B
+          specColor:
+            a: 0.2199999988079071
+            b: 0.2199999988079071
+            g: 0.2199999988079071
+            r: 0.2199999988079071
+          specular: Tifany-CocoFaceMapS_1001
+    -     category: 9
+          color:
+            a: 1
+            b: 0.5188679099082947
+            g: 0.012237449176609516
+            r: 0.47422677278518677
+          diffuse: ""
+          emissive: ""
+          normal: ""
+          specColor:
+            a: 0.8389999866485596
+            b: 0.31131964921951294
+            g: 0.31131964921951294
+            r: 0.31131964921951294
+          specular: ""
+    -     category: 10
+          color:
+            a: 1
+            b: 0.5188679099082947
+            g: 0.012237449176609516
+            r: 0.47422677278518677
+          diffuse: ""
+          emissive: ""
+          normal: ""
+          specColor:
+            a: 0.8389999866485596
+            b: 0.31131964921951294
+            g: 0.31131964921951294
+            r: 0.31131964921951294
+          specular: ""
+    -     category: 11
+          color:
+            a: 1
+            b: 1.5754716396331787
+            g: 1.6266144514083862
+            r: 2
+          diffuse: GenitalsTexture
+          emissive: ""
+          normal: GenitalNormals
+          specColor:
+            a: 1
+            b: 0.7547169327735901
+            g: 0.7547169327735901
+            r: 0.7547169327735901
+          specular: ""
