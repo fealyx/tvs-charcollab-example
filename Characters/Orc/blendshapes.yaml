@@ -114,13 +114,13 @@ blendshapes:
     -     name: Genesis3Female__PBMThighsTone
           value: 82.53347778320312
     -     name: Genesis3Female__PBMStomachDepth
-          value: 0.6010428071022034
+          value: 29.14650535583496
     -     name: Genesis3Female__PBMShouldersSize
           value: 33.660987854003906
     -     name: Genesis3Female__PBMSacralDimples
           value: 96.00005340576172
     -     name: Genesis3Female__PBMRibcageSize
-          value: 0.40069520473480225
+          value: 19.43100357055664
     -     name: Genesis3Female__PBMNipplesDiameter
           value: 508.31793212890625
     -     name: Genesis3Female__PBMNeckSize
@@ -199,8 +199,10 @@ blendshapes:
           value: -73.42500305175781
     -     name: Genesis3Female__Eye Lids Bottom Puffy
           value: 205.2165985107422
+    -     name: Genesis3Female__Z WE 11 Rdm Exp
+          value: 2.235586166381836
     -     name: Genesis3Female__eCTRLvIH Breath
-          value: 20.13356590270996
+          value: 26.477001190185547
     -     name: Genesis3Female__ScaredFear-NoMouth
           value: 0.030517578125
     -     name: Genesis3Female__LipSync-ArousalGasp

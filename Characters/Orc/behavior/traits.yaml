@@ -1,5 +1,5 @@
 _traits:
-    -     _active: false
+    -     _active: true
           _name: 1
     -     _active: false
           _name: 2
@@ -11,11 +11,11 @@ _traits:
           _name: 5
     -     _active: false
           _name: 6
-    -     _active: false
+    -     _active: true
           _name: 7
     -     _active: false
           _name: 8
-    -     _active: false
+    -     _active: true
           _name: 9
     -     _active: false
           _name: 10
