@@ -7,7 +7,7 @@ boneData:
           lossyZScale: 0
           ragdollBoneName: ""
     -     boneName: pelvis
-          lossyUniformNoCompScale: -0.08673566579818726
+          lossyUniformNoCompScale: 0.057200074195861816
           lossyUniformScale: 0
           lossyXScale: 0
           lossyYScale: 0
@@ -17,14 +17,14 @@ boneData:
           lossyUniformNoCompScale: 0
           lossyUniformScale: 0
           lossyXScale: 0
-          lossyYScale: -0.050000011920928955
+          lossyYScale: -0.00012701749801635742
           lossyZScale: 0
           ragdollBoneName: lThighBend
     -     boneName: lShin
           lossyUniformNoCompScale: 0
           lossyUniformScale: 0
           lossyXScale: 0
-          lossyYScale: -0.050000011920928955
+          lossyYScale: -0.00012701749801635742
           lossyZScale: 0
           ragdollBoneName: lShin
     -     boneName: lFoot
@@ -45,14 +45,14 @@ boneData:
           lossyUniformNoCompScale: 0
           lossyUniformScale: 0
           lossyXScale: 0
-          lossyYScale: -0.050000011920928955
+          lossyYScale: -0.00012701749801635742
           lossyZScale: 0
           ragdollBoneName: rThighBend
     -     boneName: rShin
           lossyUniformNoCompScale: 0
           lossyUniformScale: 0
           lossyXScale: 0
-          lossyYScale: -0.050000011920928955
+          lossyYScale: -0.00012701749801635742
           lossyZScale: 0
           ragdollBoneName: rShin
     -     boneName: rFoot
@@ -70,7 +70,7 @@ boneData:
           lossyZScale: 0
           ragdollBoneName: ""
     -     boneName: abdomenLower
-          lossyUniformNoCompScale: -0.06281471252441406
+          lossyUniformNoCompScale: 0.07216370105743408
           lossyUniformScale: 0
           lossyXScale: 0
           lossyYScale: 0
@@ -99,7 +99,7 @@ boneData:
           ragdollBoneName: ""
     -     boneName: lCollar
           lossyUniformNoCompScale: 0
-          lossyUniformScale: 0.02421581745147705
+          lossyUniformScale: 0.16605126857757568
           lossyXScale: 0
           lossyYScale: 0
           lossyZScale: 0
@@ -107,14 +107,14 @@ boneData:
     -     boneName: lShldrBend
           lossyUniformNoCompScale: 0
           lossyUniformScale: 0
-          lossyXScale: -0.14760124683380127
+          lossyXScale: 0.03591179847717285
           lossyYScale: 0
           lossyZScale: 0
           ragdollBoneName: lShldrBend
     -     boneName: lForearmBend
           lossyUniformNoCompScale: 0
           lossyUniformScale: 0
-          lossyXScale: -0.14760124683380127
+          lossyXScale: 0.03591179847717285
           lossyYScale: 0
           lossyZScale: 0
           ragdollBoneName: lForearmBend
@@ -127,7 +127,7 @@ boneData:
           ragdollBoneName: ""
     -     boneName: rCollar
           lossyUniformNoCompScale: 0
-          lossyUniformScale: 0.02421581745147705
+          lossyUniformScale: 0.16605126857757568
           lossyXScale: 0
           lossyYScale: 0
           lossyZScale: 0
@@ -135,14 +135,14 @@ boneData:
     -     boneName: rShldrBend
           lossyUniformNoCompScale: 0
           lossyUniformScale: 0
-          lossyXScale: -0.14760124683380127
+          lossyXScale: 0.03591179847717285
           lossyYScale: 0
           lossyZScale: 0
           ragdollBoneName: rShldrBend
     -     boneName: rForearmBend
           lossyUniformNoCompScale: 0
           lossyUniformScale: 0
-          lossyXScale: -0.14760124683380127
+          lossyXScale: 0.03591179847717285
           lossyYScale: 0
           lossyZScale: 0
           ragdollBoneName: rForearmBend
@@ -162,7 +162,7 @@ boneData:
           ragdollBoneName: ""
     -     boneName: head
           lossyUniformNoCompScale: 0
-          lossyUniformScale: 0.025375723838806152
+          lossyUniformScale: 0.008118867874145508
           lossyXScale: 0
           lossyYScale: 0
           lossyZScale: 0

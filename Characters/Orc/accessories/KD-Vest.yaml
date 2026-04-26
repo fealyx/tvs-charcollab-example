@@ -1,0 +1,345 @@
+blendshapes:
+    -     name: KD1_Vest_7989__Loosen Front Upper
+          value: 17.98822784423828
+    -     name: KD1_Vest_7989__Expand Breast 2
+          value: 37.357017517089844
+    -     name: KD1_Vest_7989__Expand Breast 1
+          value: 37.357017517089844
+    -     name: KD1_Vest_7989__PHMFantasyNose02_div1
+          value: -44.9254035949707
+    -     name: KD1_Vest_7989__Cheetah Head
+          value: 15.999984741210938
+    -     name: KD1_Vest_7989__FHM-Dia_head
+          value: 15.904922485351562
+    -     name: KD1_Vest_7989__G3 Celebrity Series 24
+          value: 49.172916412353516
+    -     name: KD1_Vest_7989__Breasts Style Snoopy A
+          value: 35.70596694946289
+    -     name: KD1_Vest_7989__Breasts Adjust Upper Curve
+          value: 5.435943603515625
+    -     name: KD1_Vest_7989__Areolae Scale Up
+          value: -8.88128662109375
+    -     name: KD1_Vest_7989__FBMOlympia7
+          value: 100
+    -     name: KD1_Vest_7989__PBMWaistWidth
+          value: 23.958253860473633
+    -     name: KD1_Vest_7989__PBMUpperArmsSize
+          value: 83.04585266113281
+    -     name: KD1_Vest_7989__PBMStomachDepth
+          value: 0.6010428071022034
+    -     name: KD1_Vest_7989__PBMShouldersSize
+          value: 33.660987854003906
+    -     name: KD1_Vest_7989__PBMRibcageSize
+          value: 0.40069520473480225
+    -     name: KD1_Vest_7989__PBMNipplesDiameter
+          value: 508.31793212890625
+    -     name: KD1_Vest_7989__PBMNeckSize
+          value: 56.69081115722656
+    -     name: KD1_Vest_7989__PBMHipSize
+          value: 50.65394592285156
+    -     name: KD1_Vest_7989__PBMBreastsSize
+          value: 40.43865203857422
+    -     name: KD1_Vest_7989__PBMBreastsDiameter
+          value: 0.9569892883300781
+    -     name: KD1_Vest_7989__FBMThin
+          value: -0.27800649404525757
+    -     name: KD1_Vest_7989__FBMHeight
+          value: 0.4077177047729492
+    -     name: KD1_Vest_7989__FBMHeavy
+          value: -1.3178677558898926
+    -     name: KD1_Vest_7989__FBMFitnessSize
+          value: 7.989557266235352
+    -     name: KD1_Vest_7989__FBMFitnessDetails
+          value: 96.69850158691406
+    -     name: KD1_Vest_7989__FBMBodybuilderSize
+          value: 82.88780212402344
+    -     name: KD1_Vest_7989__FBMBodybuilderDetails
+          value: 81.50865173339844
+    -     name: KD1_Vest_7989__CTRLBreastsNatural
+          value: 3.5614013671875
+    -     name: KD1_Vest_7989__NippleAdjustment
+          value: 70
+    -     name: KD1_Vest_7989__RevealNipples
+          value: 50.650917053222656
+colors:
+    -     a: 1
+          b: 0
+          g: 0.1438162624835968
+          r: 0.21022820472717285
+    -     a: 1
+          b: 0
+          g: 0.09607098996639252
+          r: 0.1681242287158966
+    -     a: 1
+          b: 0
+          g: 0.05861716344952583
+          r: 0.08629748970270157
+customMaterials:
+    -     costumeDataMaterialPath: KD-Vest-color-colorable
+          customDiffuseFileName: ""
+          customEmissiveFileName: ""
+          customMatProperties:
+              -         defaultValue: 0.6499999761581421
+                        displayName: Metallic
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _DetailSpecLerp
+              -         defaultValue: 0
+                        displayName: Gloss Max
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlossMax
+              -         defaultValue: 0
+                        displayName: Gloss Min
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlossMin
+              -         defaultValue: 1
+                        displayName: Bumpiness
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:
+                            -             propertyName: _BumpScale
+                            -             propertyName: _DetailNormalMapScale
+              -         defaultValue: 0
+                        displayName: Glitter Scale
+                        materialIndex: -1
+                        maxValue: 3
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlitterTiling
+              -         defaultValue: -1
+                        displayName: Glitter Filter
+                        materialIndex: -1
+                        maxValue: 4
+                        minValue: -4
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlitterFilter
+              -         defaultValue: 0
+                        displayName: HUE Shift
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _HSVAHue
+              -         defaultValue: 0
+                        displayName: Saturation
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _HSVASaturation
+              -         defaultValue: 0
+                        displayName: Brightness
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _HSVAValue
+              -         defaultValue: 0
+                        displayName: Contrast
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _Contrast
+              -         defaultValue: 0
+                        displayName: Emission Intensity
+                        materialIndex: -1
+                        maxValue: 5
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: EmissionIntensity
+          customNormalFileName: ""
+          customSpecularFileName: ""
+          materialIndex: 0
+    -     costumeDataMaterialPath: KD-Vest-color-colorable
+          customDiffuseFileName: ""
+          customEmissiveFileName: ""
+          customMatProperties:
+              -         defaultValue: 1
+                        displayName: Metallic
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _DetailSpecLerp
+              -         defaultValue: 0.2958579957485199
+                        displayName: Gloss Max
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlossMax
+              -         defaultValue: 0
+                        displayName: Gloss Min
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlossMin
+              -         defaultValue: 1
+                        displayName: Bumpiness
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:
+                            -             propertyName: _BumpScale
+                            -             propertyName: _DetailNormalMapScale
+              -         defaultValue: 0
+                        displayName: Glitter Scale
+                        materialIndex: -1
+                        maxValue: 3
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlitterTiling
+              -         defaultValue: -1
+                        displayName: Glitter Filter
+                        materialIndex: -1
+                        maxValue: 4
+                        minValue: -4
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlitterFilter
+              -         defaultValue: 0
+                        displayName: HUE Shift
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _HSVAHue
+              -         defaultValue: 0
+                        displayName: Saturation
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _HSVASaturation
+              -         defaultValue: 0
+                        displayName: Brightness
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _HSVAValue
+              -         defaultValue: 0
+                        displayName: Contrast
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _Contrast
+              -         defaultValue: 0
+                        displayName: Emission Intensity
+                        materialIndex: -1
+                        maxValue: 5
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: EmissionIntensity
+          customNormalFileName: ""
+          customSpecularFileName: ""
+          materialIndex: 1
+    -     costumeDataMaterialPath: ""
+          customDiffuseFileName: ""
+          customEmissiveFileName: ""
+          customMatProperties:
+              -         defaultValue: 0
+                        displayName: Metallic
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _DetailSpecLerp
+              -         defaultValue: 0
+                        displayName: Gloss
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _Glossiness
+              -         defaultValue: 0.7200000286102295
+                        displayName: Gloss Max
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlossMax
+              -         defaultValue: 0
+                        displayName: Gloss Min
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlossMin
+              -         defaultValue: 1
+                        displayName: Bumpiness
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:
+                            -             propertyName: _BumpScale
+                            -             propertyName: _DetailNormalMapScale
+              -         defaultValue: 0
+                        displayName: Glitter Scale
+                        materialIndex: -1
+                        maxValue: 3
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlitterTiling
+              -         defaultValue: -1
+                        displayName: Glitter Filter
+                        materialIndex: -1
+                        maxValue: 4
+                        minValue: -4
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _GlitterFilter
+              -         defaultValue: 0
+                        displayName: HUE Shift
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _HSVAHue
+              -         defaultValue: 0
+                        displayName: Saturation
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _HSVASaturation
+              -         defaultValue: 0
+                        displayName: Brightness
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _HSVAValue
+              -         defaultValue: 0
+                        displayName: Contrast
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: -1
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _Contrast
+              -         defaultValue: 0
+                        displayName: Emission Intensity
+                        materialIndex: -1
+                        maxValue: 5
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: EmissionIntensity
+          customNormalFileName: ""
+          customSpecularFileName: ""
+          materialIndex: 2
+hideInCaseOfOverwear: false
+itemName: KD-Vest
+shouldHideHair: false
