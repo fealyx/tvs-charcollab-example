@@ -10,7 +10,7 @@ blendshapes:
     -     name: Genesis3Female__eCTRLSmile
           value: 0.030517578125
     -     name: Genesis3Female__SCLFingersLength
-          value: -119.59654998779297
+          value: -100
     -     name: Genesis3Female__eCTRLvW
           value: 0.030517578125
     -     name: Genesis3Female__eCTRLvUW
@@ -38,25 +38,23 @@ blendshapes:
     -     name: Genesis3Female__eCTRLBrowOuterUp-Down
           value: 0.030517578125
     -     name: Genesis3Female__SCLPropagatingFootR
-          value: 38.96867370605469
+          value: 40.506874084472656
     -     name: Genesis3Female__SCLPropagatingFootL
-          value: 33.730133056640625
+          value: 30.000001907348633
     -     name: Genesis3Female__G3 Celebrity Series 24
-          value: 40.23613739013672
-    -     name: Genesis3Female__Miko Body
-          value: 13.055118560791016
-    -     name: Genesis3Female__GC_BodyMorph
-          value: 63.175254821777344
+          value: 49.172916412353516
     -     name: Genesis3Female__Felicia Hands
-          value: 115.02510070800781
+          value: 55.56312942504883
     -     name: Genesis3Female__Felicia Feets
-          value: 64.86363220214844
+          value: 29.61066436767578
+    -     name: Genesis3Female__Breasts Style Snoopy A
+          value: 35.70596694946289
     -     name: Genesis3Female__Breasts Adjust Upper Curve
           value: 5.435943603515625
     -     name: Genesis3Female__Areolae Scale Up
-          value: 79.91647338867188
-    -     name: Genesis3Female__Areolae Perk Concentrated
-          value: 47.79796600341797
+          value: -8.88128662109375
+    -     name: Genesis3Female__Nose Style Nubian
+          value: 0.24029016494750977
     -     name: Genesis3Female__Nose Style Nordic
           value: -0.247114896774292
     -     name: Genesis3Female__Nose Style Indian A
@@ -66,17 +64,17 @@ blendshapes:
     -     name: Genesis3Female__Nose Scale
           value: 35.08817672729492
     -     name: Genesis3Female__Nose Lower Height
-          value: 87.96759033203125
+          value: 72.89446258544922
     -     name: Genesis3Female__Nose Depth Alt
-          value: 155.58380126953125
+          value: 100
     -     name: Genesis3Female__Mouth Width Alt
           value: -0.247114896774292
     -     name: Genesis3Female__Lip Upper Enlarge
-          value: 27.757572174072266
+          value: -50.985050201416016
     -     name: Genesis3Female__Eyes Scale
-          value: -21.909582138061523
+          value: -45.466495513916016
     -     name: Genesis3Female__Eyes Height A
-          value: -36.48847198486328
+          value: -36.1462516784668
     -     name: Genesis3Female__Eyes Droop
           value: -51.6127815246582
     -     name: Genesis3Female__Eyes Distance
@@ -84,7 +82,7 @@ blendshapes:
     -     name: Genesis3Female__Eyes Asian A
           value: -100
     -     name: Genesis3Female__Eyes Arched
-          value: 176.5940704345703
+          value: 50.90238952636719
     -     name: Genesis3Female__Eye Lids Inner Depth
           value: -71.0824966430664
     -     name: Genesis3Female__Eye Lids Hieght A
@@ -94,101 +92,107 @@ blendshapes:
     -     name: Genesis3Female__Chin Pointed
           value: 100
     -     name: Genesis3Female__Chin Length
-          value: -35.00590515136719
-    -     name: Genesis3Female__PBMVyriaNails
-          value: -225.02593994140625
+          value: 32.04058837890625
+    -     name: Genesis3Female__FBMOlympia7
+          value: 100
     -     name: Genesis3Female__PHMLipsThin
-          value: -52.13814926147461
+          value: -52.38526916503906
     -     name: Genesis3Female__PHMEyesAngledOuter
           value: -120.58501434326172
     -     name: Genesis3Female__PHMEyesAngledInner
-          value: 228.64990234375
+          value: 140.32528686523438
     -     name: Genesis3Female__PHMEarsElfLong
           value: 75.0772476196289
     -     name: Genesis3Female__PHMFantasyNose02_div1
           value: -44.9254035949707
     -     name: Genesis3Female__PBMWristSize
-          value: -119.59654998779297
+          value: -22.603919982910156
     -     name: Genesis3Female__PBMWaistWidth
           value: 23.958253860473633
     -     name: Genesis3Female__PBMUpperArmsSize
-          value: 14.969825744628906
+          value: 83.04585266113281
     -     name: Genesis3Female__PBMThighsTone
-          value: 127.99996948242188
+          value: 82.53347778320312
     -     name: Genesis3Female__PBMStomachDepth
-          value: 74.10798645019531
+          value: 0.6010428071022034
+    -     name: Genesis3Female__PBMShouldersSize
+          value: 33.660987854003906
     -     name: Genesis3Female__PBMSacralDimples
           value: 96.00005340576172
     -     name: Genesis3Female__PBMRibcageSize
-          value: 49.40532684326172
+          value: 0.40069520473480225
     -     name: Genesis3Female__PBMNipplesDiameter
           value: 508.31793212890625
     -     name: Genesis3Female__PBMNeckSize
-          value: 77.58937072753906
+          value: 56.69081115722656
     -     name: Genesis3Female__PBMHipSize
-          value: -96
+          value: 50.65394592285156
     -     name: Genesis3Female__PBMHandsThickness
-          value: -232.60374450683594
+          value: -126.8583984375
     -     name: Genesis3Female__PBMGlutesWidth
-          value: 15.999984741210938
+          value: 49.941104888916016
     -     name: Genesis3Female__PBMGlutesUpperDepth
-          value: -381.5230407714844
+          value: 45.418426513671875
     -     name: Genesis3Female__PBMGlutesSize
-          value: 114.75653839111328
+          value: 50.45640563964844
     -     name: Genesis3Female__PBMGlutesLowerDepth
           value: -73.98686218261719
     -     name: Genesis3Female__PBMForearmsSize
-          value: 23.958253860473633
+          value: 90.42818450927734
     -     name: Genesis3Female__PBMFootLengthR
           value: -273.45751953125
     -     name: Genesis3Female__PBMFootLengthL
           value: -300.8033447265625
     -     name: Genesis3Female__PBMFeetThickness
-          value: -37.744903564453125
-    -     name: Genesis3Female__PBMBreastsUnderCurve
-          value: -97.52233123779297
+          value: 200
     -     name: Genesis3Female__PBMBreastsSize
-          value: -94.20893096923828
+          value: 40.43865203857422
     -     name: Genesis3Female__PBMBreastsDiameter
-          value: 56.389808654785156
-    -     name: Genesis3Female__FBMVoluptuous
-          value: 43.81908416748047
+          value: 0.9569892883300781
     -     name: Genesis3Female__FBMThin
           value: -0.27800649404525757
     -     name: Genesis3Female__FBMHeight
-          value: 1.8532514572143555
+          value: 0.4077177047729492
     -     name: Genesis3Female__FBMHeavy
           value: -1.3178677558898926
+    -     name: Genesis3Female__FBMFitnessSize
+          value: 7.989557266235352
+    -     name: Genesis3Female__FBMFitnessDetails
+          value: 96.69850158691406
+    -     name: Genesis3Female__FBMBodybuilderSize
+          value: 82.88780212402344
+    -     name: Genesis3Female__FBMBodybuilderDetails
+          value: 81.50865173339844
     -     name: Genesis3Female__CTRLBreastsNatural
-          value: 27.118301391601562
+          value: 3.5614013671875
     -     name: Genesis3Female__Canine UP 03
-          value: 99.54017639160156
+          value: 24.998291015625
     -     name: Genesis3Female__Canine DOWN 04
-          value: 56.29764938354492
+          value: 100
     -     name: Genesis3Female__PBMNavel
           value: 100
     -     name: Genesis3Female__Nipple Scale All
-          value: -31.99999237060547
+          value: -15
+    -     name: Genesis3Female__Nipple Forward
+          value: -40
     -     name: Genesis3Female__PBMGensPinch
-          value: 91.32797241210938
+          value: 80.72736358642578
     -     name: Genesis3Female__Teeth Scale
           value: -100
     -     name: Genesis3Female__eCTRLLipsPucker
           value: 15.93795394897461
     -     name: Genesis3Female__FHM-Dia_head
           value: 15.904922485351562
-    -     name: Genesis3Female__Nipple Inverted
-          value: -45.70317077636719
     -     name: Genesis3Female__SexyLips
-          value: -1.4826774597167969
+          value: 31.505176544189453
     -     name: Genesis3Female__ChinSize
-          value: -60.564064025878906
+          value: -50
     -     name: Genesis3Female__NoseWidth
-          value: -164.4041748046875
+          value: -71.41876220703125
     -     name: Genesis3Female__UpperLipsCurvedSides
           value: 25.28656768798828
     -     name: Genesis3Female__NosePetite
-          value: 21.942386627197266
+          value: 74.03108978271484
     -     name: Genesis3Female__Cheetah Head
           value: 15.999984741210938
     -     name: Genesis3Female__EyesDownTurn
@@ -196,7 +200,7 @@ blendshapes:
     -     name: Genesis3Female__Eye Lids Bottom Puffy
           value: 205.2165985107422
     -     name: Genesis3Female__eCTRLvIH Breath
-          value: 36.468441009521484
+          value: 20.13356590270996
     -     name: Genesis3Female__ScaredFear-NoMouth
           value: 0.030517578125
     -     name: Genesis3Female__LipSync-ArousalGasp
@@ -232,7 +236,7 @@ blendshapes:
     -     name: Genesis3Female__LipSync-SurpriseFeel
           value: 0.030517578125
     -     name: Genesis3Female__LowerLipsEnlarge
-          value: 3.95355224609375
+          value: 22.733116149902344
     -     name: Genesis3Female__UpperLipsSharp
           value: 37.39442825317383
     -     name: Genesis3Female__TeethWidth
@@ -241,6 +245,8 @@ blendshapes:
           value: 0.030517578125
     -     name: Genesis3Female__LipSync-ExtraPleasure
           value: 0.030517578125
+    -     name: Genesis3Female__HipShape
+          value: -51.42253494262695
     -     name: Genesis3Female__ClitorisSize
           value: 28.190183639526367
     -     name: Genesis3Female__VaginaLipsLength

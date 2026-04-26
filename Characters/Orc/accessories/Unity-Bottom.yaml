@@ -1,0 +1,98 @@
+blendshapes:
+    -     name: Unity_Bottom_2329__FBMThin
+          value: -0.27800649404525757
+    -     name: Unity_Bottom_2329__FBMOlympia7
+          value: 100
+    -     name: Unity_Bottom_2329__FBMBodybuilderSize
+          value: 82.88780212402344
+    -     name: Unity_Bottom_2329__Hip Loosen All 1
+          value: 0.3944873809814453
+    -     name: Unity_Bottom_2329__Hip Loosen Sides 1
+          value: -0.2366483211517334
+    -     name: Unity_Bottom_2329__Hip Loosen Sides 2
+          value: 26.58780860900879
+    -     name: Unity_Bottom_2329__Rear Loosen 1
+          value: 10.927038192749023
+    -     name: Unity_Bottom_2329__PBMWaistWidth
+          value: 23.958253860473633
+    -     name: Unity_Bottom_2329__PBMThighsTone
+          value: 82.53347778320312
+    -     name: Unity_Bottom_2329__PBMStomachDepth
+          value: 0.6010428071022034
+    -     name: Unity_Bottom_2329__PBMSacralDimples
+          value: 96.00005340576172
+    -     name: Unity_Bottom_2329__PBMHipSize
+          value: 50.65394592285156
+    -     name: Unity_Bottom_2329__PBMGlutesWidth
+          value: 49.941104888916016
+    -     name: Unity_Bottom_2329__PBMGlutesUpperDepth
+          value: 45.418426513671875
+    -     name: Unity_Bottom_2329__PBMGlutesSize
+          value: 50.45640563964844
+    -     name: Unity_Bottom_2329__PBMGlutesLowerDepth
+          value: -73.98686218261719
+    -     name: Unity_Bottom_2329__FBMHeight
+          value: 0.4077177047729492
+    -     name: Unity_Bottom_2329__FBMHeavy
+          value: -1.3178677558898926
+    -     name: Unity_Bottom_2329__FBMFitnessSize
+          value: 7.989557266235352
+    -     name: Unity_Bottom_2329__FBMFitnessDetails
+          value: 96.69850158691406
+    -     name: Unity_Bottom_2329__FBMBodybuilderDetails
+          value: 81.50865173339844
+    -     name: Unity_Bottom_2329__PBMGensPinch
+          value: 80.72736358642578
+colors:
+    -     a: 1
+          b: 0
+          g: 0.05861716344952583
+          r: 0.08629748970270157
+customMaterials:
+    -     costumeDataMaterialPath: ""
+          customDiffuseFileName: ""
+          customEmissiveFileName: ""
+          customMatProperties:
+              -         defaultValue: 0
+                        displayName: Metallic
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _Metallic
+              -         defaultValue: 0
+                        displayName: Gloss
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _Glossiness
+              -         defaultValue: 1
+                        displayName: Bumpiness
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:
+                            -             propertyName: _BumpScale
+                            -             propertyName: _DetailNormalMapScale
+              -         defaultValue: 0
+                        displayName: PBR
+                        materialIndex: -1
+                        maxValue: 1
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: _DetailSpecLerp
+              -         defaultValue: 0
+                        displayName: Emission Intensity
+                        materialIndex: -1
+                        maxValue: 5
+                        minValue: 0
+                        otherMaterialIndexes: []
+                        properties:             -             propertyName: EmissionIntensity
+          customNormalFileName: ""
+          customSpecularFileName: ""
+          materialIndex: 0
+hideInCaseOfOverwear: false
+itemName: Unity-Bottom
+shouldHideHair: false

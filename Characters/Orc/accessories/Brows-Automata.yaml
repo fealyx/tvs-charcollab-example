@@ -1,0 +1,268 @@
+blendshapes:
+    -     name: BrowsShell__Z WE 22
+          value: 0.030517578125
+    -     name: BrowsShell__Z WE 11
+          value: 0.030517578125
+    -     name: BrowsShell__PBMSTEDI-Cry
+          value: 0.030517578125
+    -     name: BrowsShell__V7 Disgust
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLSmile
+          value: 0.030517578125
+    -     name: BrowsShell__SCLFingersLength
+          value: -100
+    -     name: BrowsShell__eCTRLvW
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvUW
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvTH
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvOW
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvM
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvL
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvK
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvIH
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvF
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvEH
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvEE
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLvAA
+          value: 0.030517578125
+    -     name: BrowsShell__eCTRLBrowOuterUp-Down
+          value: 0.030517578125
+    -     name: BrowsShell__SCLPropagatingFootR
+          value: 40.506874084472656
+    -     name: BrowsShell__SCLPropagatingFootL
+          value: 30.000001907348633
+    -     name: BrowsShell__G3 Celebrity Series 24
+          value: 49.172916412353516
+    -     name: BrowsShell__Felicia Hands
+          value: 55.56312942504883
+    -     name: BrowsShell__Felicia Feets
+          value: 29.61066436767578
+    -     name: BrowsShell__Breasts Style Snoopy A
+          value: 35.70596694946289
+    -     name: BrowsShell__Breasts Adjust Upper Curve
+          value: 5.435943603515625
+    -     name: BrowsShell__Areolae Scale Up
+          value: -8.88128662109375
+    -     name: BrowsShell__Nose Style Nubian
+          value: 0.24029016494750977
+    -     name: BrowsShell__Nose Style Nordic
+          value: -0.247114896774292
+    -     name: BrowsShell__Nose Style Indian A
+          value: 100
+    -     name: BrowsShell__Nose Style Asian A
+          value: 0.24029016494750977
+    -     name: BrowsShell__Nose Scale
+          value: 35.08817672729492
+    -     name: BrowsShell__Nose Lower Height
+          value: 72.89446258544922
+    -     name: BrowsShell__Nose Depth Alt
+          value: 100
+    -     name: BrowsShell__Mouth Width Alt
+          value: -0.247114896774292
+    -     name: BrowsShell__Lip Upper Enlarge
+          value: -50.985050201416016
+    -     name: BrowsShell__Eyes Scale
+          value: -45.466495513916016
+    -     name: BrowsShell__Eyes Height A
+          value: -36.1462516784668
+    -     name: BrowsShell__Eyes Droop
+          value: -51.6127815246582
+    -     name: BrowsShell__Eyes Distance
+          value: -5.436235427856445
+    -     name: BrowsShell__Eyes Asian A
+          value: -100
+    -     name: BrowsShell__Eyes Arched
+          value: 50.90238952636719
+    -     name: BrowsShell__Eye Lids Inner Depth
+          value: -71.0824966430664
+    -     name: BrowsShell__Eye Lids Hieght A
+          value: 151.2581787109375
+    -     name: BrowsShell__Eye Lids Depth
+          value: 450.9577331542969
+    -     name: BrowsShell__Chin Pointed
+          value: 100
+    -     name: BrowsShell__Chin Length
+          value: 32.04058837890625
+    -     name: BrowsShell__FBMOlympia7
+          value: 100
+    -     name: BrowsShell__PHMLipsThin
+          value: -52.38526916503906
+    -     name: BrowsShell__PHMEyesAngledOuter
+          value: -120.58501434326172
+    -     name: BrowsShell__PHMEyesAngledInner
+          value: 140.32528686523438
+    -     name: BrowsShell__PHMEarsElfLong
+          value: 75.0772476196289
+    -     name: BrowsShell__PHMFantasyNose02_div1
+          value: -44.9254035949707
+    -     name: BrowsShell__PBMWristSize
+          value: -22.603919982910156
+    -     name: BrowsShell__PBMWaistWidth
+          value: 23.958253860473633
+    -     name: BrowsShell__PBMUpperArmsSize
+          value: 83.04585266113281
+    -     name: BrowsShell__PBMThighsTone
+          value: 82.53347778320312
+    -     name: BrowsShell__PBMStomachDepth
+          value: 0.6010428071022034
+    -     name: BrowsShell__PBMShouldersSize
+          value: 33.660987854003906
+    -     name: BrowsShell__PBMSacralDimples
+          value: 96.00005340576172
+    -     name: BrowsShell__PBMRibcageSize
+          value: 0.40069520473480225
+    -     name: BrowsShell__PBMNipplesDiameter
+          value: 508.31793212890625
+    -     name: BrowsShell__PBMNeckSize
+          value: 56.69081115722656
+    -     name: BrowsShell__PBMHipSize
+          value: 50.65394592285156
+    -     name: BrowsShell__PBMHandsThickness
+          value: -126.8583984375
+    -     name: BrowsShell__PBMGlutesWidth
+          value: 49.941104888916016
+    -     name: BrowsShell__PBMGlutesUpperDepth
+          value: 45.418426513671875
+    -     name: BrowsShell__PBMGlutesSize
+          value: 50.45640563964844
+    -     name: BrowsShell__PBMGlutesLowerDepth
+          value: -73.98686218261719
+    -     name: BrowsShell__PBMForearmsSize
+          value: 90.42818450927734
+    -     name: BrowsShell__PBMFootLengthR
+          value: -273.45751953125
+    -     name: BrowsShell__PBMFootLengthL
+          value: -300.8033447265625
+    -     name: BrowsShell__PBMFeetThickness
+          value: 200
+    -     name: BrowsShell__PBMBreastsSize
+          value: 40.43865203857422
+    -     name: BrowsShell__PBMBreastsDiameter
+          value: 0.9569892883300781
+    -     name: BrowsShell__FBMThin
+          value: -0.27800649404525757
+    -     name: BrowsShell__FBMHeight
+          value: 0.4077177047729492
+    -     name: BrowsShell__FBMHeavy
+          value: -1.3178677558898926
+    -     name: BrowsShell__FBMFitnessSize
+          value: 7.989557266235352
+    -     name: BrowsShell__FBMFitnessDetails
+          value: 96.69850158691406
+    -     name: BrowsShell__FBMBodybuilderSize
+          value: 82.88780212402344
+    -     name: BrowsShell__FBMBodybuilderDetails
+          value: 81.50865173339844
+    -     name: BrowsShell__CTRLBreastsNatural
+          value: 3.5614013671875
+    -     name: BrowsShell__Canine UP 03
+          value: 24.998291015625
+    -     name: BrowsShell__Canine DOWN 04
+          value: 100
+    -     name: BrowsShell__PBMNavel
+          value: 100
+    -     name: BrowsShell__Nipple Scale All
+          value: -15
+    -     name: BrowsShell__Nipple Forward
+          value: -40
+    -     name: BrowsShell__PBMGensPinch
+          value: 80.72736358642578
+    -     name: BrowsShell__Teeth Scale
+          value: -100
+    -     name: BrowsShell__eCTRLLipsPucker
+          value: 15.93795394897461
+    -     name: BrowsShell__FHM-Dia_head
+          value: 15.904922485351562
+    -     name: BrowsShell__SexyLips
+          value: 31.505176544189453
+    -     name: BrowsShell__ChinSize
+          value: -50
+    -     name: BrowsShell__NoseWidth
+          value: -71.41876220703125
+    -     name: BrowsShell__UpperLipsCurvedSides
+          value: 25.28656768798828
+    -     name: BrowsShell__NosePetite
+          value: 74.03108978271484
+    -     name: BrowsShell__Cheetah Head
+          value: 15.999984741210938
+    -     name: BrowsShell__EyesDownTurn
+          value: -73.42500305175781
+    -     name: BrowsShell__Eye Lids Bottom Puffy
+          value: 205.2165985107422
+    -     name: BrowsShell__eCTRLvIH Breath
+          value: 20.13356590270996
+    -     name: BrowsShell__ScaredFear-NoMouth
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-ArousalGasp
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-Moan
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-SmallPainScream
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-PainScream
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-Lust
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-Pleasure
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-Pleasure2
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-PostOrgasm
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-PreOrgasm
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-Laugh
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-LaughM
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-Discomfort
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-LaughM-Strong
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-Laugh-Strong
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-Shame
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-SurpriseFeel
+          value: 0.030517578125
+    -     name: BrowsShell__LowerLipsEnlarge
+          value: 22.733116149902344
+    -     name: BrowsShell__UpperLipsSharp
+          value: 37.39442825317383
+    -     name: BrowsShell__TeethWidth
+          value: 100
+    -     name: BrowsShell__LipSync-PleasureSmile
+          value: 0.030517578125
+    -     name: BrowsShell__LipSync-ExtraPleasure
+          value: 0.030517578125
+    -     name: BrowsShell__HipShape
+          value: -51.42253494262695
+    -     name: BrowsShell__ClitorisSize
+          value: 28.190183639526367
+    -     name: BrowsShell__VaginaLipsLength
+          value: -15.999984741210938
+    -     name: BrowsShell__BootyFat
+          value: 48
+    -     name: BrowsShell__SunkenCheeks
+          value: -21.827199935913086
+    -     name: BrowsShell__Separation
+          value: 100
+colors:
+    -     a: 1
+          b: 0
+          g: 0
+          r: 0.037735819816589355
+customMaterials: []
+hideInCaseOfOverwear: false
+itemName: Brows-Automata
+shouldHideHair: false

@@ -1,0 +1,5 @@
+occlusionDatas:
+    -     bodyPart: Torso
+          costumeName: Unity-Bottom
+          maskName: underwear-bottom
+          textureName: Allure-Panty-torso-mask

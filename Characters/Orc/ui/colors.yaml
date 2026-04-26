@@ -8,6 +8,83 @@ colors:
                           r: 1
                         currentColourName: DEFAULT
                         customMaterialPath: ""
+                        materialIndexes:
+                            - 0
+                            - 1
+                            - 2
+                        uiColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+              -         colorSelectorIndex: 7
+                        currentColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+                        currentColourName: CUSTOM
+                        customMaterialPath: KD-Vest-color-carbon
+                        materialIndexes:             - 0
+                        uiColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+              -         colorSelectorIndex: 7
+                        currentColor:
+                          a: 1
+                          b: 0
+                          g: 0.4141600430011749
+                          r: 0.4839586615562439
+                        currentColourName: CUSTOM
+                        customMaterialPath: KD-Vest-color-colorable
+                        materialIndexes:             - 1
+                        uiColor:
+                          a: 1
+                          b: 0
+                          g: 0.4141600430011749
+                          r: 0.4839586615562439
+              -         colorSelectorIndex: 7
+                        currentColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+                        currentColourName: CUSTOM
+                        customMaterialPath: KD-Vest-color-colorable
+                        materialIndexes:             - 2
+                        uiColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+          name: exportColorButtonKD-Vest
+    -     colorButtonData:
+              -         colorSelectorIndex: 7
+                        currentColor:
+                          a: 1
+                          b: 0.3304769992828369
+                          g: 0.09091299772262573
+                          r: 0.2851540744304657
+                        currentColourName: CUSTOM
+                        customMaterialPath: Gammaray-Chestplate-color-white
+                        materialIndexes:             - 0
+                        uiColor:
+                          a: 1
+                          b: 0.3304769992828369
+                          g: 0.09091299772262573
+                          r: 0.2851540744304657
+          name: exportColorButtonGammaray-Chestplate-Cover
+    -     colorButtonData:
+              -         colorSelectorIndex: 0
+                        currentColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+                        currentColourName: DEFAULT
+                        customMaterialPath: ""
                         materialIndexes: []
                         uiColor:
                           a: 1
@@ -33,6 +110,99 @@ colors:
                           g: 0.4006650745868683
                           r: 0.9990851283073425
           name: exportColorButtonChaceHair
+    -     colorButtonData:
+              -         colorSelectorIndex: 7
+                        currentColor:
+                          a: 1
+                          b: 0
+                          g: 0.1438162624835968
+                          r: 0.21022820472717285
+                        currentColourName: CUSTOM
+                        customMaterialPath: Gammaray-Chestplate-color-white
+                        materialIndexes:             - 0
+                        uiColor:
+                          a: 1
+                          b: 0
+                          g: 0.1438162624835968
+                          r: 0.21022820472717285
+          name: exportColorButtonGammaray-Chestplate-Cover
+    -     colorButtonData:
+              -         colorSelectorIndex: 0
+                        currentColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+                        currentColourName: DEFAULT
+                        customMaterialPath: ""
+                        materialIndexes:
+                            - 0
+                            - 1
+                            - 2
+                        uiColor:
+                          a: 1
+                          b: 1
+                          g: 1
+                          r: 1
+              -         colorSelectorIndex: 7
+                        currentColor:
+                          a: 1
+                          b: 0
+                          g: 0.1438162624835968
+                          r: 0.21022820472717285
+                        currentColourName: CUSTOM
+                        customMaterialPath: KD-Vest-color-colorable
+                        materialIndexes:             - 0
+                        uiColor:
+                          a: 1
+                          b: 0
+                          g: 0.1438162624835968
+                          r: 0.21022820472717285
+              -         colorSelectorIndex: 7
+                        currentColor:
+                          a: 1
+                          b: 0
+                          g: 0.09607098996639252
+                          r: 0.1681242287158966
+                        currentColourName: CUSTOM
+                        customMaterialPath: KD-Vest-color-colorable
+                        materialIndexes:             - 1
+                        uiColor:
+                          a: 1
+                          b: 0
+                          g: 0.09607098996639252
+                          r: 0.1681242287158966
+              -         colorSelectorIndex: 7
+                        currentColor:
+                          a: 1
+                          b: 0
+                          g: 0.05861716344952583
+                          r: 0.08629748970270157
+                        currentColourName: CUSTOM
+                        customMaterialPath: ""
+                        materialIndexes:             - 2
+                        uiColor:
+                          a: 1
+                          b: 0
+                          g: 0.05861716344952583
+                          r: 0.08629748970270157
+          name: exportColorButtonKD-Vest
+    -     colorButtonData:
+              -         colorSelectorIndex: 7
+                        currentColor:
+                          a: 1
+                          b: 0
+                          g: 0.05861716344952583
+                          r: 0.08629748970270157
+                        currentColourName: DEFAULT
+                        customMaterialPath: ""
+                        materialIndexes:             - 0
+                        uiColor:
+                          a: 1
+                          b: 0
+                          g: 0.05861716344952583
+                          r: 0.08629748970270157
+          name: exportColorButtonUnity-Bottom
     -     colorButtonData:
               -         colorSelectorIndex: 18
                         currentColor:
@@ -118,12 +288,12 @@ colors:
     -     colorButtonData: []
           name: exportColorButtonMen Bottom Item
     -     colorButtonData:
-              -         colorSelectorIndex: 0
+              -         colorSelectorIndex: 7
                         currentColor:
                           a: 1
                           b: 0
                           g: 0
-                          r: 0
+                          r: 0.037735819816589355
                         currentColourName: DEFAULT
                         customMaterialPath: ""
                         materialIndexes:             - 0
@@ -131,21 +301,5 @@ colors:
                           a: 1
                           b: 0
                           g: 0
-                          r: 0
-          name: exportColorButtonBrows-BI-12
-    -     colorButtonData:
-              -         colorSelectorIndex: 0
-                        currentColor:
-                          a: 1
-                          b: 1
-                          g: 1
-                          r: 1
-                        currentColourName: DEFAULT
-                        customMaterialPath: ""
-                        materialIndexes: []
-                        uiColor:
-                          a: 1
-                          b: 1
-                          g: 1
-                          r: 1
-          name: exportColorButtonLongHoop-Earing-L
+                          r: 0.037735819816589355
+          name: exportColorButtonBrows-Automata
